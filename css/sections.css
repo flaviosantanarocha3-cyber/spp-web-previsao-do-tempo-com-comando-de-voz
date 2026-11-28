@@ -200,7 +200,8 @@
   margin-top: 1rem;
   padding: 1rem;
   background-color: var(--cor-superficie-caixa-ia);
-  text-align: left;
+  text-align: justify;
+  letter-spacing: -1px;
   overflow-wrap: break-word;
 }
 
