@@ -1,8 +1,13 @@
 export default async function handler(req, res) {
-  const chave = process.env.GROQ_API_KEY;
+  if (req.method !== "POST") {
+    return res.status(405).json({
+      erro: "Método não permitido",
+    });
+  }
 
-  res.status(200).json({
-    funcionando: true,
-    chaveExiste: !!chave,
+  const { mensagem } = req.body;
+
+  return res.status(200).json({
+    recebi: mensagem,
   });
 }
