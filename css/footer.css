@@ -1,0 +1,29 @@
+
+
+/* ==========================================================================
+   4. FOOTER
+   ========================================================================== */
+
+/* Container do footer */
+.rodape {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* Conteúdo do footer */
+.rodape-conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Texto do footer */
+.rodape-texto {
+    color: #ffffff;
+    font-size: 14px;
+}

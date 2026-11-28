@@ -1,0 +1,92 @@
+/* ==========================================================================
+   6. RESPONSIVIDADE
+   ========================================================================== */
+
+/* Tablets e celulares grandes (até 600px) */
+@media (max-width: 600px) {
+  /* Principal */
+  .caixa-maior {
+    width: 90%;
+    padding: 16px;
+  }
+
+  .input-cidade {
+    width: calc(100% - 130px);
+    font-size: 1rem;
+  }
+
+  .botao {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .img-botao {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  /* Section */
+  .caixa-media {
+    width: 90%;
+    padding: 1rem;
+    max-height: calc(100vh - 200px);
+  }
+
+  .cidade {
+    font-size: 1.5rem;
+  }
+
+  .temp {
+    font-size: 32px;
+  }
+
+  .umidade {
+    font-size: 1rem;
+  }
+
+  .icone {
+    width: 4rem;
+  }
+}
+
+/* Celulares pequenos (até 400px) */
+@media (max-width: 400px) {
+  /* Principal */
+  .caixa-maior {
+    width: 95%;
+  }
+
+  .input-cidade {
+    width: calc(100% - 110px);
+    font-size: 1rem;
+  }
+
+  .botao {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  .img-botao {
+    width: 2rem;
+    height: 2rem;
+  }
+
+  /* Section */
+  .caixa-media {
+    width: 95%;
+    padding: 1rem;
+    max-height: calc(100vh - 180px);
+  }
+
+  .cidade {
+    font-size: 1.5rem;
+  }
+
+  .temp {
+    font-size: 1.5rem;
+  }
+
+  .icone {
+    width: 50px;
+  }
+}

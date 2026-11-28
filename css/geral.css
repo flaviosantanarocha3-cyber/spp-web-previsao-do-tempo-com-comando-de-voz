@@ -1,0 +1,40 @@
+/* ==========================================================================
+   1. RESET E BASE
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-style: normal;
+}
+
+body {
+  background: linear-gradient(160deg, #0f172a 0%, #1e3a8a 55%, #0284c7 100%);
+  background-attachment: fixed;
+
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 5rem;
+  overflow-x: hidden;
+  font-family: "Nunito Sans", sans-serif;
+  font-weight: 400;
+}
+
+h1,
+h2,
+h3,
+.titulo-cidade,
+.temperatura {
+  font-family: "Outfit", sans-serif;
+  font-weight: 700;
+}
+
+.temperatura {
+  font-variant-numeric: tabular-nums;
+}

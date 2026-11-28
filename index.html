@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Previsão do Tempo</title>
+
+    <!-- Meta tags básicas de SEO -->
+    <meta
+      name="description"
+      content="Consulte a previsão do tempo atualizada, condições climáticas e dicas de vestuário para o seu dia."
+    />
+    <meta
+      name="keywords"
+      content="previsão do tempo, clima, temperatura, meteorologia, hoje"
+    />
+    <meta name="author" content="Flavio Santana" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Telegram) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Previsão do Tempo" />
+    <meta
+      property="og:description"
+      content="Consulte a previsão do tempo atualizada, condições climáticas e dicas de vestuário para o seu dia."
+    />
+    <meta
+      property="og:image"
+      content="https://seusite.com.br/assets/og-previsao.png"
+    />
+    <meta property="og:url" content="https://seusite.com.br/" />
+    <meta property="og:site_name" content="Previsão do Tempo" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicon/favicon.ico"
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Previsão do Tempo" />
+    <meta
+      name="twitter:description"
+      content="Consulte a previsão do tempo atualizada, condições climáticas e dicas de vestuário para o seu dia."
+    />
+    <meta
+      name="twitter:image"
+      content="https://seusite.com.br/assets/og-previsao.png"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <!-- Folhas de estilo -->
+    <link rel="stylesheet" href="CSS/geral.css" />
+    <link rel="stylesheet" href="CSS/header.css" />
+    <link rel="stylesheet" href="CSS/sections.css" />
+    <link rel="stylesheet" href="CSS/footer.css" />
+    <link rel="stylesheet" href="CSS/responsivo.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Outfit:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <header class="cabecalho-app">
+    <h1 class="titulo-app">Previsão do Tempo</h1>
+    <p class="instrucao-app">
+      Digite o nome da cidade ou clique no microfone para consultar o clima.
+    </p>
+  </header>
+
+  <body>
+    <main>
+      <div class="caixa-maior">
+        <input
+          class="input-cidade"
+          placeholder="Digite uma cidade (ex: São Paulo)"
+          aria-label="Nome da cidade"
+          autocomplete="off"
+        />
+        <div class="caixa-botao">
+          <button class="botao" onclick="cliqueiNoBotao()">
+            <img src="images/lupa.jpg" alt="buscar" class="img-botao" />
+          </button>
+          <button class="botao" onclick="ativaMicrofone()">
+            <img src="images/microfone.jpg" alt="microfone" class="img-botao" />
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div class="caixa-media"></div>
+
+    <footer class="rodape">
+      <div class="rodape-conteudo">
+        <p class="rodape-texto">
+          &copy; 2026 Flavio Santana. Todos os direitos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

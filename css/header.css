@@ -1,0 +1,52 @@
+/* ==========================================================================
+   5. SCROLLBAR CUSTOMIZADA
+   ========================================================================== */
+
+/* Adicione no :root */
+:root {
+  --cor-texto-instrucao: rgba(255, 255, 255, 0.85);
+}
+
+.cabecalho-app {
+  width: 34rem; /* 544px (68 * 8px) */
+  max-width: 100%;
+  text-align: center;
+  margin-bottom: 1.5rem; /* 24px (3 * 8px) */
+}
+
+.titulo-app {
+  font-family: "Outfit", sans-serif;
+  font-size: 2rem; /* 32px (4 * 8px) */
+  line-height: 2.5rem; /* 40px (5 * 8px) */
+  font-weight: 700;
+  color: var(--cor-texto-principal);
+  margin-bottom: 0.5rem; /* 8px (1 * 8px) */
+}
+
+.instrucao-app {
+  font-size: 1rem; /* 16px (2 * 8px) */
+  line-height: 1.5rem; /* 24px (3 * 8px) */
+  color: var(--cor-texto-instrucao);
+}
+
+.caixa-media::-webkit-scrollbar-track,
+.caixa-media::-webkit-scrollbar-thumb {
+  border-radius: 0.5rem;
+}
+
+/* Scrollbar webkit (Chrome, Safari, Edge) */
+.caixa-media::-webkit-scrollbar {
+  width: 0.5rem; /* 8px (1 * 8px) */
+}
+
+.caixa-media::-webkit-scrollbar-track {
+  background: var(--cor-superficie-caixa-ia);
+}
+
+.caixa-media::-webkit-scrollbar-thumb {
+  background: var(--cor-superficie-botao-hover);
+}
+
+.caixa-media::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.5);
+}

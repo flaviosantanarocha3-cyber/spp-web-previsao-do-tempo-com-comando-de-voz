@@ -1,0 +1,8 @@
+
+.env
+.env.local
+node_modules/
+
+let chaveAPI = "bf59c0e34e5827bed43097183953230b";
+
+Key / Name: GROQ_API_KEY
