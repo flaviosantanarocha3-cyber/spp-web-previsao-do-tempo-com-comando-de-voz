@@ -197,11 +197,10 @@
 }
 
 .resposta-ia {
-  margin-top: 24rem;
+  margin-top: 2rem;
   padding: 1rem;
   background-color: var(--cor-superficie-caixa-ia);
   text-align: justify;
-  letter-spacing: 1px;
   overflow-wrap: break-word;
 }
 
