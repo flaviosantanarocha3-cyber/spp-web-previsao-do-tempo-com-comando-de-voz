@@ -112,32 +112,30 @@ async function pedirSugestaoRoupa() {
     respostaIA.textContent = "🔄 Pensando na sugestão...";
 
     // Fazendo a requisição pura via HTTP POST
-    let resposta = await fetch(
-      "https://api.groq.com/openai/v1/chat/completions",
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Authorization: "Bearer " + chaveGroq,
-        },
-        body: JSON.stringify({
-          model: "openai/gpt-oss-20b",
-          stream: false,
-          temperature: 0.7,
-          max_tokens: 500,
-          messages: [
-            {
-              role: "user",
-              content: `Quero sugestões de vestimentas para o dia de hoje.
-                        Estou exatamente na cidade de: ${cidade.textContent},
-                        a temperatura atual é: ${temperatura.textContent}
-                        e a umidade está em: ${umidade.textContent}
-                        Me dê sugestões em 2 frases curtas e objetivas em tom amigável.`,
-            },
-          ],
-        }),
+    let resposta = await fetch("/api/groq", {
+      method: "POST",
+
+      headers: {
+        "Content-Type": "application/json",
       },
-    );
+
+      body: JSON.stringify({
+        model: "openai/gpt-oss-20b",
+        stream: false,
+        temperature: 0.7,
+        max_tokens: 500,
+        messages: [
+          {
+            role: "user",
+            content: `Quero sugestões de vestimentas para o dia de hoje.
+                    Estou exatamente na cidade de: ${cidade.textContent},
+                    a temperatura atual é: ${temperatura.textContent}
+                    e a umidade está em: ${umidade.textContent}
+                    Me dê sugestões em 2 frases curtas e objetivas em tom amigável.`,
+          },
+        ],
+      }),
+    });
 
     // Verifica se a resposta foi bem sucedida
     if (!resposta.ok) {
