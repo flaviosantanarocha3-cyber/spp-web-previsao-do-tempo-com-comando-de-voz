@@ -197,7 +197,8 @@
 }
 
 .resposta-ia {
-  margin-top: 2rem;
+  margin-top: 8px;
+  font-size: 24px;
   padding: 1rem;
   background-color: var(--cor-superficie-caixa-ia);
   text-align: justify;
